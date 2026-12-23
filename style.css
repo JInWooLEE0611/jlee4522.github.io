@@ -538,9 +538,72 @@ body {
 .project-link:hover {
   background: #1d4ed8;
 }
-//Debugging RED
+/* Debugging RED */
 
 .debug-heading {
   color: #b42318;
   font-weight: 700;
 }
+
+/* Categorized projects — extends the original sky-blue theme */
+.nav a[aria-current="page"] { color: var(--blue-dark); text-decoration: underline; text-underline-offset: 5px; }
+.projects-page { max-width: 1100px; }
+.projects-page .page-title-block p { color: var(--blue-dark); }
+.projects-page .toolbar { max-width: 980px; margin: 0 auto 38px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 13px; }
+.projects-page .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.projects-page .filters button, .projects-page .search { font: inherit; font-size: 13px; border: 1px solid var(--border); background: #f9fcff; border-radius: 8px; padding: 8px 12px; color: var(--blue-dark); }
+.projects-page .filters button { cursor: pointer; font-weight: 700; }
+.projects-page .filters button[aria-pressed="true"] { color: #fff; background: var(--blue-dark); border-color: var(--blue-dark); }
+.projects-page .search { width: min(280px, 100%); }
+.projects-page .category { max-width: 980px; margin: 0 auto 45px; scroll-margin-top: 20px; }
+.projects-page .category-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; border-bottom: 2px solid var(--border); padding-bottom: 10px; margin-bottom: 20px; }
+.projects-page .category-head h2 { font-family: Georgia, "Times New Roman", serif; color: var(--blue-dark); font-size: clamp(25px, 3.5vw, 34px); line-height: 1.2; margin: 0 0 5px; }
+.projects-page .category-head p, .projects-page .count { color: var(--muted); font-size: 14px; margin: 0; }
+.projects-page .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; align-items: start; }
+.projects-page .project { background: #f9fcff; border: 3px solid var(--border); border-radius: 20px; box-shadow: 0 6px 16px rgba(110,168,220,.12); min-width: 0; padding: 22px 22px 0; }
+.projects-page .project:has(details[open]) { grid-column: 1 / -1; }
+.projects-page .project > h3 { font-family: Georgia, "Times New Roman", serif; color: var(--blue-dark); font-size: 26px; line-height: 1.22; margin: 5px 0 10px; }
+.projects-page .card-top { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.projects-page .meta { color: var(--muted); font-size: 13px; font-weight: 700; margin: 0; }
+.projects-page .description { margin: 0 0 14px; color: var(--text); font-size: 15px; }
+.projects-page .tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 16px; }
+.projects-page .tags span { font-size: 12px; background: #e6f2fc; color: var(--blue-dark); border-radius: 6px; padding: 3px 8px; }
+.projects-page .status { color: #815c15; background: #fff5d8; border-radius: 6px; padding: 2px 7px; font-size: 12px; }
+.projects-page .metric { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px; padding: 8px 0 14px; border-top: 1px solid #dceaf7; }
+.projects-page .metric strong { font-size: 25px; color: var(--blue-dark); }
+.projects-page .metric span { color: var(--muted); font-size: 13px; }
+.projects-page details { border-top: 1px solid #dceaf7; }
+.projects-page summary { display: flex; align-items: center; justify-content: space-between; cursor: pointer; list-style: none; padding: 12px 0; font-weight: 700; color: var(--blue-dark); }
+.projects-page summary::-webkit-details-marker { display: none; }
+.projects-page .expand::before { content: "+"; font-size: 27px; color: var(--blue); line-height: 1; }
+.projects-page details[open] .expand::before { content: "−"; }
+.projects-page .detail { font-size: 16px; line-height: 1.75; padding: 3px 0 22px; overflow-wrap: anywhere; }
+.projects-page .detail h3 { color: #1f3550; margin: 20px 0 8px; font-size: 19px; }
+.projects-page .detail h4 { color: #1f3550; font-size: 16px; margin: 16px 0 8px; }
+.projects-page .detail .debug-heading { color: #b42318; }
+.projects-page .detail pre { background: #eaf3fa; border: 1px solid #dceaf7; padding: 14px; border-radius: 8px; overflow: auto; }
+.projects-page .detail a { color: var(--blue-dark); font-weight: 700; }
+.projects-page .detail img, .projects-page .detail video { max-width: 100%; height: auto; max-height: 600px; object-fit: contain; }
+.projects-page .project-image-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%,220px), 1fr)); }
+.projects-page .project-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.projects-page .project-links a { border: 1px solid var(--border); background: #fff; border-radius: 7px; padding: 7px 10px; text-decoration: none; }
+.projects-page table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; text-align: left; }
+.projects-page th, .projects-page td { padding: 10px; border-bottom: 1px solid #dceaf7; }
+.projects-page caption { text-align: left; font-weight: 700; }
+.projects-page .empty { text-align: center; color: var(--muted); }
+[hidden] { display: none !important; }
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible { outline: 3px solid var(--blue-dark); outline-offset: 3px; }
+#imageDialog { border: 0; padding: 15px; border-radius: 12px; max-width: 94vw; max-height: 94vh; }
+#imageDialog::backdrop { background: rgba(0,0,0,.86); }
+#imageDialog img { display: block; max-width: 86vw; max-height: 79vh; object-fit: contain; }
+#imageDialog form { display: flow-root; }
+#imageDialog button { float: right; border: 1px solid var(--border); color: var(--blue-dark); background: #fff; border-radius: 5px; padding: 6px 12px; margin: 0 0 10px; cursor: pointer; }
+@media (max-width: 800px) {
+  .topbar { padding: 18px 20px 8px; }
+  .nav { gap: 18px; }
+  .projects-page .cards { grid-template-columns: 1fr; gap: 16px; }
+  .projects-page .project { padding: 17px 16px 0; }
+  .projects-page .project > h3 { font-size: 23px; }
+  .projects-page th, .projects-page td { font-size: 12px; padding: 5px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
