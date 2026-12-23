@@ -75,7 +75,7 @@
    
       <li><a href="assets/DigitalTram_Report.pdf" download>Analysis Report (PDF)</a></li>
     </ul>
-  </div></details></article></div></section><section id="fpga" class="category"><div class="category-head"><div><h2>FPGA &amp; SoC Design</h2><p>Personal RTL, memory interfaces and SoC integration</p></div><span class="count">3 projects</span></div><div class="cards"><article class="project" id="axi" data-group="fpga" data-search="AXI4-Lite BRAM &amp; OLED Integration Zynq, AXI4-Lite, Vivado, Vitis Personal · In progress Integrating a native BRAM controller and SPI display master through memory-mapped PS–PL communication."><div class="card-top"><p class="meta">Personal · In progress</p><span class="status progress">In progress</span></div><h3>AXI4-Lite BRAM &amp; OLED Integration</h3><p class="description">Integrating a native BRAM controller and SPI display master through memory-mapped PS–PL communication.</p><div class="tags"><span>Zynq</span><span>AXI4-Lite</span><span>Vivado</span><span>Vitis</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
+  </div></details></article></div></section><section id="fpga" class="category"><div class="category-head"><div><h2>FPGA &amp; SoC Design</h2><p>Independent RTL development, SoC integration and FPGA training</p></div><span class="count">2 projects</span></div><div class="cards"><article class="project" id="axi" data-group="fpga" data-search="SH1106 OLED SPI BRAM ILA AXI4-Lite BRAM &amp; OLED Integration Zynq, AXI4-Lite, Vivado, Vitis Personal · In progress Integrating a native BRAM controller and SPI display master through memory-mapped PS–PL communication."><div class="card-top"><p class="meta">Personal · In progress</p><span class="status progress">In progress</span></div><h3>AXI4-Lite BRAM &amp; OLED Integration</h3><p class="description">Integrating a native BRAM controller and SPI display master through memory-mapped PS–PL communication.</p><div class="tags"><span>Zynq</span><span>AXI4-Lite</span><span>Vivado</span><span>Vitis</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
       Sep 2026 – Present
     </p>
 
@@ -170,461 +170,7 @@ which represents the number of FPGA system clock cycles in one half-period of SC
     </p>
   </li>
 </ol>
-  </div></details></article><article class="project" id="oled" data-group="fpga" data-search="OLED SPI Controller Arty Z7-10, SH1106, Verilog Personal · 2026 Built an OLED initialization and transfer state machine for an SH1106 display."><div class="card-top"><p class="meta">Personal · 2026</p></div><h3>OLED SPI Controller</h3><p class="description">Built an OLED initialization and transfer state machine for an SH1106 display.</p><div class="tags"><span>Arty Z7-10</span><span>SH1106</span><span>Verilog</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><h3>Architecture & contribution</h3><p>Developed an independent FPGA SPI controller using an Arty Z7-10 and an SH1106 128 × 64 OLED.</p><ul><li>Implemented reset, initialization, clear and text-display control.</li><li>Coordinated command/data selection, serial-clock generation and byte transmission.</li></ul><h3>Validation & results</h3><p>Verified display operation on hardware.</p></div></details></article><article class="project" id="bram" data-group="fpga" data-search="Native BRAM Controller Verilog, BRAM, Vivado ILA Personal · 2026 Implemented read/write sequencing with latency-aware control and on-chip signal observation."><div class="card-top"><p class="meta">Personal · 2026</p></div><h3>Native BRAM Controller</h3><p class="description">Implemented read/write sequencing with latency-aware control and on-chip signal observation.</p><div class="tags"><span>Verilog</span><span>BRAM</span><span>Vivado ILA</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><h3>Architecture & contribution</h3><p>Built a BRAM controller with a write, wait, read and check sequence.</p><ul><li>Managed memory control signals and synchronous read latency.</li><li>Used Vivado Integrated Logic Analyzer to inspect state, address and data behavior.</li></ul><h3>Validation & results</h3><p>Verified the standalone controller before beginning AXI integration.</p></div></details></article></div></section><section id="devices" class="category"><div class="category-head"><div><h2>Semiconductor Devices &amp; Technology</h2><p>Device physics, modeling and characterization</p></div><span class="count">2 projects</span></div><div class="cards"><article class="project" id="tcad" data-group="devices" data-search="MOSFET &amp; SONOS Memory Simulation Sentaurus TCAD, Device Physics Training · 2026 Modeled MOSFET transport, scaling effects, leakage and charge-trapping memory behavior."><div class="card-top"><p class="meta">Training · 2026</p></div><h3>MOSFET &amp; SONOS Memory Simulation</h3><p class="description">Modeled MOSFET transport, scaling effects, leakage and charge-trapping memory behavior.</p><div class="tags"><span>Sentaurus TCAD</span><span>Device Physics</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
-    May 2026 
- </p> 
-
-    <h3>1. Introduction</h3>
-    <p>
-      This project focuses on understanding Synopsys Sentaurus TCAD simulation. The main objective was to simulate semiconductor devices in a virtual environment and visualize their electrical and physical behavior by adjusting device parameters and command code. Through numerical simulation, MOSFET operation, short-channel effects (SCE), device optimization techniques, and SONOS memory operation were investigated. This project connected theoretical semiconductor concepts with practical device simulation and visualization.
-    </p>
-
-    <h3>2. TCAD Workflow</h3>
-    <a href="assets/tcad_workflow.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/tcad_workflow.png" alt="Sentaurus Workbench TCAD workflow" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <p>
-      Sentaurus Workbench was used to organize the simulation flow. Device structures were created in Sentaurus Structure Editor (SDE), electrical characteristics were simulated in Sentaurus Device (SDevice), and physical quantities were visualized in Sentaurus Visual.
-    </p>
-
-    <h3>3. Device Construction</h3>
-
-    <h4>Doping Structure</h4>
-    <a href="assets/doping_structure.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/doping_structure.png" alt="nMOS doping structure" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <p>
-      The nMOS device structure was generated using Sentaurus Structure Editor (SDE). The source and drain regions were heavily doped, while the substrate remained lightly doped to form p-n junctions.
-    </p>
-
-    <h4>Mesh Structure</h4>
-    <a href="assets/mesh_structure.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/mesh_structure.png" alt="TCAD mesh structure" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <p>
-      Mesh refinement was applied near the gate oxide and source/drain junctions, where strong electric-field gradients occur. Fine meshing improves numerical accuracy in regions with rapid physical variation.
-    </p>
-
-    <h3>4. MOSFET Fundamentals</h3>
-
-    <h4>Output Characteristics</h4>
-    <a href="assets/id_vd_output_curve.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/id_vd_output_curve.png" alt="MOSFET Id-Vd output characteristics" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <p>
-      The drain current increases linearly at low drain voltage and gradually enters saturation as the channel approaches pinch-off. Higher gate voltage produces stronger inversion and increases the drain current.
-    </p>
-
-    <h4>Transfer Characteristics</h4>
-    <a href="assets/id_vg_transfer_curve.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/id_vg_transfer_curve.png" alt="MOSFET Id-Vg transfer characteristics" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <p>
-      The transfer curve shows the transition from cutoff to strong inversion. Current below the threshold voltage follows exponential behavior, known as subthreshold conduction.
-    </p>
-    
-    <h4>Long-Channel vs. Short-Channel MOSFET</h4>
-
-    <p>
-      Compared with the long-channel device, the short-channel MOSFET shows larger off-state leakage and degraded gate control. This behavior is caused by stronger drain-channel coupling.
-    </p>
-
-    
-    <h3>5. Short-Channel Effects</h3>
-
-    <h4>Threshold Voltage Roll-Off</h4>
-    <a href="assets/vth_rolloff.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/vth_rolloff.png" alt="Threshold voltage roll-off for different channel lengths" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <p>
-      As channel length decreases, threshold voltage decreases due to charge sharing between the source and drain depletion regions. This effect is known as threshold voltage roll-off.
-    </p>
-
-    <h4>Subthreshold Swing Degradation</h4>
-    <p>
-      The 50 nm device exhibits a more gradual subthreshold slope and higher leakage current. This degradation results from increased short-channel effects and weaker gate control over the channel.
-    </p>
-
-
-    <h4>DIBL</h4>
-    <p>
-      Increasing drain bias lowers the source-channel potential barrier and effectively reduces threshold voltage. This phenomenon is known as Drain-Induced Barrier Lowering (DIBL).
-    </p>
-
-    <h4>Punch-Through</h4>
-    <p>
-      When the source and drain depletion regions merge, carriers can flow directly between the source and drain without sufficient gate control. This leakage mechanism is known as punch-through current.
-    </p>
-
-    <h3>6. Short-Channel Improvement</h3>
-
-    <h4>LDD Structure</h4>
-    <a href="assets/ldd_structure.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/ldd_structure.png" alt="LDD MOSFET structure" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <a href="assets/ldd_vs_short_channel.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/ldd_vs_short_channel.png" alt="LDD and conventional short-channel MOSFET comparison" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <p>
-      A lightly doped drain (LDD) extension was introduced between the channel and the heavily doped drain region. The LDD device exhibits lower leakage current and improved subthreshold behavior because the drain electric field is distributed over a larger distance, reducing DIBL and hot-carrier effects.
-    </p>
-
-    <h4>Halo+LDD vs. LDD Implantation</h4>
-    <a href="assets/halo_structure.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/halo_structure.png" alt="Halo implantation structure" class="project-img" loading="lazy" decoding="async">
-    </a>
-   <p>
-Halo implantation introduces a locally higher body doping concentration near the source and drain junctions. Compared with the LDD-only structure, the Halo+LDD device exhibits a steeper conduction-band profile near the channel edges, indicating stronger electrostatic confinement and improved gate control.
-</p>
-
-<p>
-The additional halo doping suppresses depletion-region encroachment from the source and drain, allowing the channel potential barrier to maintain a more abrupt and well-defined shape. As a result, DIBL, punch-through current, and short-channel effects are reduced while subthreshold behavior is improved.
-</p>
-
-<h4>LDD + HALO vs. Short-Channel : Transfer Characteristic Comparison</h4>
-
-<a href="assets/halo_transfer_comparison.png" target="_blank" rel="noopener noreferrer">
-  <img src="assets/halo_transfer_comparison.png" alt="Transfer characteristic comparison between short-channel and Halo+LDD MOSFET" class="project-img" loading="lazy" decoding="async">
-</a>
-
-<p>
-The transfer characteristics of the conventional short-channel MOSFET and the Halo+LDD device were compared under different drain biases. The conventional short-channel device exhibits larger threshold voltage variation and increased off-state leakage as drain voltage increases.
-</p>
-
-<p>
-In contrast, the Halo+LDD structure maintains a steeper subthreshold slope and reduced drain-bias dependence. The improved electrostatic control suppresses DIBL and short-channel effects, resulting in lower leakage current and more stable threshold voltage behavior.
-</p>
-
-    <h3>7. Gate-Induced Drain Leakage (GIDL)</h3>
-
-<h4>GIDL Current Characteristics</h4>
-
-<a href="assets/gidl_current.png" target="_blank" rel="noopener noreferrer">
-  <img src="assets/gidl_current.png" alt="Drain, source, and substrate current during GIDL operation" class="project-img" loading="lazy" decoding="async">
-</a>
-
-<p>
-  Gate-Induced Drain Leakage (GIDL) was investigated by monitoring the drain, source, and substrate current components during a gate-voltage sweep. Under large negative gate bias, a strong electric field develops near the gate-drain overlap region, inducing band-to-band tunneling and generating leakage current even when the channel remains off.
-</p>
-
-<p>
-  The drain and source currents represent the resulting leakage path, while the substrate current indicates carrier generation inside the silicon body. The appearance of measurable current under negative gate bias confirms the onset of GIDL leakage caused by high-field tunneling rather than normal channel conduction.
-</p>
-
-    <h3>8. SONOS Memory</h3>
-
-    <h4>SONOS Structure and Conduction Band Diagram</h4>
-    <a href="assets/sonos_band_diagram.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/sonos_band_diagram.png" alt="SONOS conduction band diagram" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <p>
-      SONOS memory consists of an oxide-nitride-oxide stack, where charge is stored inside the silicon nitride layer. Unlike a floating-gate memory device, SONOS stores charge in localized trap states within the nitride layer.
-    </p>
-    <p>
-      The conduction-band profile illustrates the tunneling barrier between silicon and the nitride storage layer. Under programming bias, electrons tunnel through the thin oxide layer and become trapped inside the nitride layer.
-    </p>
-
-    <h4>Programming Operation</h4>
-    <a href="assets/sonos_program_trapped_charge.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/sonos_program_trapped_charge.png" alt="SONOS trapped charge under programming voltage" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <a href="assets/sonos_program_transfer_curve.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/sonos_program_transfer_curve.png" alt="SONOS threshold voltage shift during programming" class="project-img" loading="lazy" decoding="async">
-    </a>
-    <p>
-      Increasing gate voltage increases electron trapping inside the nitride layer. Higher trapped charge produces a larger threshold voltage shift. The transfer curves shift toward higher threshold voltage as more charge is trapped, representing the programmed memory state.
-    </p>
-
-    <h4>Erase Operation</h4>
-    <a href="assets/sonos_erase_curve.png" target="_blank" rel="noopener noreferrer">
-      <img src="assets/sonos_erase_curve.png" alt="SONOS erase operation transfer curve" class="project-img" loading="lazy" decoding="async">
-    </a>
-  <p>
-As the erase voltage becomes more negative, more trapped electrons are removed from the nitride layer, resulting in a lower threshold voltage and a stronger erase effect.
-</p>
-
-<p>
-However, when the erase voltage becomes excessively large (e.g., -15 V), the strong electric field may induce unwanted charge injection or charge redistribution within the ONO stack, causing the threshold voltage to increase again.
-</p>
-    <h3>9. CMOS Integration Theory</h3>
-    <p>
-      CMOS fabrication consists of FEOL processes for transistor formation and BEOL processes for interconnect fabrication. FEOL includes oxidation, photolithography, implantation, shallow trench isolation (STI), and well formation. BEOL includes metallization, chemical mechanical polishing (CMP), and interconnect formation.
-    </p>
-
-    <h3>Reflection</h3>
-    <p>
-      Through TCAD simulation, semiconductor concepts that were previously studied only theoretically became visually observable. In particular, short-channel effects, subthreshold conduction, DIBL, GIDL, and SONOS memory operation were better understood by examining electrical characteristics and physical distributions directly from simulation results.
-    </p>
-
-<h3>Project Materials</h3>
-
-<ul>
-  <li>
-    <a href="assets/TCAD_COMMANDCODE_ANNOTATED_FULL.pdf" target="_blank" class="project-link" rel="noopener noreferrer">
-       Annotated Sentaurus TCAD Command Code (PDF)
-    </a>
-  </li>
-
-  <li>
-    <a href="assets/tcad_certificate.pdf" target="_blank" class="project-link" rel="noopener noreferrer">
-       Training Certificate (PDF)
-    </a>
-  </li>
-</ul>
-
-<p>
-  Certificate of Completion issued by the Korea Semiconductor Training Institute (KSTI). 
-  Completed the <em>TCAD Simulation for Nanoelectronic Device Design (Intermediate Level)</em> training program (24 hours).
-</p>
-  </div></details></article><article class="project" id="mosfet" data-group="devices" data-search="MOSFET I–V Characterization 2N7000, Measurement, Device Physics Academic project · 2026 Measured and analyzed MOSFET current–voltage characteristics, inversion and threshold behavior."><div class="card-top"><p class="meta">Academic project · 2026</p></div><h3>MOSFET I–V Characterization</h3><p class="description">Measured and analyzed MOSFET current–voltage characteristics, inversion and threshold behavior.</p><div class="tags"><span>2N7000</span><span>Measurement</span><span>Device Physics</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
-      Spring 2026
-    </p>
-
-    <h3>Project Overview</h3>
-    <p>
-      This project focuses on understanding the fundamental physics behind MOSFET operation and
-      experimentally examining its current–voltage (I–V) characteristics. To prepare for the
-      experiment, I studied the theoretical foundations of semiconductor devices, including
-      carrier behavior, energy-band concepts, p–n junction physics, and MOS capacitor behavior
-      under different bias conditions.
-    </p>
-
-    <p>
-      Based on this theoretical background, I built a breadboard setup using an n-channel MOSFET
-      to measure and analyze its I–V characteristics under different gate and drain bias
-      conditions. The project emphasizes connecting device physics theory to practical
-      measurement and data analysis.
-    </p>
-
-    <h3>My Experience / Project Concept</h3>
-    <p>
-      To prepare for this project, I focused on building a strong theoretical foundation in
-      semiconductor physics. I studied concepts such as crystal lattice structure, energy–momentum
-      (E–k) diagrams, density of states (DOS), Fermi level, and carrier behavior under thermal
-      equilibrium and non-equilibrium conditions.
-    </p>
-
-    <p>
-      I also studied MOS capacitor physics and band diagram behavior under bias, with particular
-      attention to depletion and inversion conditions. In addition, I explored threshold voltage
-      formation, realistic threshold voltage behavior in practical devices, and current–voltage
-      relationships in the linear and saturation regions of MOSFET operation.
-    </p>
-
-    <p>
-      Through this process, I connected theoretical device physics concepts to real experimental
-      measurements by constructing a hardware setup, collecting I–V data, estimating threshold
-      voltage, and analyzing device behavior using plotted measurement results.
-    </p>
-
-    <p>
-  One limitation of this project was that the analysis was primarily based on electrical measurements, and I was not able to directly investigate fabrication-related parameters such as mobility, oxide thickness, or channel geometry.
-</p>
-
-    <p>
-  The derivation of I-V equations:
-</p>
-
-<div class="equation-box">
-  <img src="assets/mosfet_equations_box.jpg" alt="PN junction and MOSFET current equations" loading="lazy" decoding="async">
-</div>
-    
-    <h3>Key Topics and Concepts Applied</h3>
-    <ul>
-      <li>MOS Capacitor Operation and Band Diagram Under Bias</li>
-      <li>Inversion Layer Formation and Threshold Voltage</li>
-      <li>Realistic Threshold Voltage Estimation from Measured Data</li>
-      <li>MOSFET I–V Characteristics (Linear and Saturation Regions)</li>
-      <li>Gate Leakage Characteristics (Ig–Vg and Ig–Vd Behavior)</li>
-      <li>Breadboard Circuit Implementation and Device Measurement</li>
-      <li>Experimental Data Collection and Curve Analysis</li>
-    </ul>
-
-    <h3>Skills</h3>
-    <ul>
-      <li>Semiconductor Device Physics</li>
-      <li>MOSFET Operation Principles</li>
-      <li>MOS Capacitor and Band Diagram Analysis</li>
-      <li>Carrier Transport (Drift and Diffusion)</li>
-      <li>Threshold Voltage Extraction from Experimental Data</li>
-      <li>Breadboard Circuit Implementation</li>
-      <li>Electrical Measurement and Data Analysis</li>
-    </ul>
-
-    <h3>Project Report</h3>
-
-     <div class="project-image-grid">
-     <figure class="project-figure">
-        <img src="assets/mos_band_diagram_inversion.jpg" alt="MOS band diagram under bias showing inversion" class="project-image" loading="lazy" decoding="async">
-        <figcaption>MOS capacitor band diagram under bias illustrating depletion and inversion conditions.</figcaption>
-      </figure>
-
-   
-      <figure class="project-figure">
-        <img src="assets/pn_mosfet_equations.jpg" alt="PN junction and MOSFET IV equations notes" class="project-image" loading="lazy" decoding="async">
-        <figcaption>Representative notes summarizing PN junction and MOSFET I–V equations.</figcaption>
-      </figure>
-
-      <figure class="project-figure">
-        <img src="assets/hardware_implementation.jpg" alt="Breadboard MOSFET hardware implementation" class="project-image" loading="lazy" decoding="async">
-        <figcaption>Hardware implementation of the MOSFET measurement setup on a breadboard and reference figures.</figcaption>
-      </figure>
-      
-      <figure class="project-figure">
-        <img src="assets/iv_data_summary.jpg" alt="Experimental data summary and threshold voltage estimation" class="project-image" loading="lazy" decoding="async">
-        <figcaption>Measured I–V characteristics and experimental threshold voltage estimation.</figcaption>
-      </figure>
-
-
-    </div>
-
-    <h3>Project Materials</h3>
-    <ul>
-      <li>
-        <a href="https://coursera.org/share/77ee5d2268c9be5c9613ec69946ef731" target="_blank" rel="noopener noreferrer">
-          Device Physics Lecture Certificate
-        </a>
-      </li>
-
-      <li>
-        <a href="https://share.goodnotes.com/s/6j0AVk76d1sGcHbeNP9gWW" target="_blank" rel="noopener noreferrer">
-          Notes (GoodNotes)
-        </a>
-      </li>
-
-      
-    </ul>
-  </div></details></article></div></section><section id="circuits" class="category"><div class="category-head"><div><h2>Analog Circuits &amp; Measurement</h2><p>Circuit analysis and hardware validation</p></div><span class="count">2 projects</span></div><div class="cards"><article class="project" id="solar" data-group="circuits" data-search="Solar Panel Monitoring System Op-Amps, ADC, Arduino Academic project · 2025 Built a measurement front end and firmware for voltage, current and power monitoring."><div class="card-top"><p class="meta">Academic project · 2025</p></div><h3>Solar Panel Monitoring System</h3><p class="description">Built a measurement front end and firmware for voltage, current and power monitoring.</p><div class="tags"><span>Op-Amps</span><span>ADC</span><span>Arduino</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
-      Aug 2025 – Dec 2025
-    </p>
-    <h3>Project Overview</h3>
-
-
-    <p>
-      This project involved building a microcontroller-based solar panel monitoring system
-      designed to measure real-time voltage, current, and power from a small-scale solar setup.
-      The system integrated an analog front-end using operational amplifiers, voltage dividers,
-      and a shunt resistor to condition signals for ADC interfacing.
-    </p>
-
-    <p>
-      I designed the measurement circuitry, implemented embedded firmware on an Arduino platform,
-      and validated system behavior using laboratory instruments. The project strengthened my
-      understanding of analog signal conditioning, hardware integration, and practical system-level
-      measurement in an embedded environment.
-    </p>
-
-    <h3>Skills</h3>
-    <ul>
-      <li>Arduino Programming</li>
-      <li>Analog Circuit Design</li>
-      <li>Operational Amplifier (Op-Amp) Circuits</li>
-      <li>Voltage Divider and Shunt Resistor Design</li>
-      <li>ADC Interfacing</li>
-      <li>Oscilloscope Measurement</li>
-      <li>Multimeter Testing</li>
-      <li>Embedded System Integration</li>
-    </ul>
-
-    <h3>Project Images</h3>
-
-    <div class="project-image-grid">
-
-      <figure class="project-figure">
-        <img src="assets/SolarPanel_Hardware.jpg" alt="Solar panel monitoring system hardware prototype" class="project-image" loading="lazy" decoding="async">
-
-        <figcaption>
-          Hardware prototype of the microcontroller-based solar panel monitoring system.
-        </figcaption>
-      </figure>
-
-      <figure class="project-figure">
-        <img src="assets/SolarPanel_Schematic.jpg" alt="Conceptual schematic of analog measurement circuit" class="project-image" loading="lazy" decoding="async">
-
-        <figcaption>
-          Conceptual schematic showing rectifier, voltage divider, and op-amp signal conditioning.
-        </figcaption>
-      </figure>
-
-    </div>
-
-    <h3>Project Materials</h3>
-
-    <ul>
-      <li>
-        <a href="assets/SolarPanel_Report.pdf" download>
-          Analysis Report (PDF)
-        </a>
-      </li>
-    </ul>
-
-  </div></details></article><article class="project" id="bpf" data-group="circuits" data-search="Band-Pass Filter Design Transfer Functions, Bode Plots, Measurement Academic project · 2024 Derived the frequency response of a band-pass filter and compared predictions with experimental measurements."><div class="card-top"><p class="meta">Academic project · 2024</p></div><h3>Band-Pass Filter Design</h3><p class="description">Derived the frequency response of a band-pass filter and compared predictions with experimental measurements.</p><div class="tags"><span>Transfer Functions</span><span>Bode Plots</span><span>Measurement</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
-      Nov 2024 - Dec 2024
-    </p>
-
-    <h3>Project Overview</h3>
-
-    <p>
-      This project focused on the design, theoretical analysis, and experimental verification of a
-      band-pass filter (BPF). The goal was to understand how the circuit passes signals within a
-      specific frequency range while attenuating signals outside that range, and to compare theoretical
-      predictions with measured experimental behavior.
-    </p>
-
-    <p>
-      I derived the transfer function in the Laplace domain, analyzed cutoff frequencies, center
-      frequency, and bandwidth, and used Bode plot concepts to interpret the circuit response in the
-      frequency domain. Experimental measurements were then collected and compared with theoretical
-      calculations. The results showed that the measured bandwidth matched the theoretical value
-      closely, while the center frequency showed a larger deviation that was ultimately explained by
-      component tolerances in the resistors and capacitors.
-    </p>
-
-    <h3>My Experience / Project Concept</h3>
-    <p>
-      This project helped me strengthen my understanding of frequency-domain circuit analysis and the
-      relationship between mathematical modeling and real experimental behavior. I learned how to move
-      from circuit configuration to transfer-function derivation, estimate filter characteristics using
-      theoretical expressions, and interpret discrepancies between theory and measurement. In particular,
-      I gained practical insight into how component tolerances influence the center frequency and overall
-      filter response in real hardware.
-    </p>
-
-    <h3>Skills</h3>
-    <ul>
-      <li>Band-Pass Filter Analysis</li>
-      <li>Laplace-Domain Circuit Analysis</li>
-      <li>Transfer Function Derivation</li>
-      <li>Bode Plot Interpretation</li>
-      <li>Frequency Response Measurement</li>
-      <li>Cutoff Frequency / Bandwidth Analysis</li>
-      <li>Oscilloscope / PropScope Measurement</li>
-      <li>Experimental Data Analysis</li>
-    </ul>
-
-    <h3>Project Images</h3>
-    <div class="project-image-grid">
-
-
-      <figure class="project-figure">
-        <img src="assets/BPF_Theoretical_Calculation.jpg" alt="Theoretical frequency-domain calculation and Bode plot for band-pass filter" class="project-image" loading="lazy" decoding="async">
-        <figcaption>
-          Hand-derived frequency-domain analysis, transfer function derivation, and Bode plot interpretation.
-        </figcaption>
-      </figure>
-
-    </div>
-
-    <h3>Project Materials</h3>
-    <ul>
-      <li>
-        <a href="assets/BPF_Report.pdf" download>
-          Analysis Report (PDF)
-        </a>
-      </li>
-    </ul>
-
-  </div></details></article></div></section><section id="technical-training" class="category"><div class="category-head"><div><h2>Technical Training</h2><p>FPGA/RTL and semiconductor process training</p></div><span class="count">2 projects</span></div><div class="cards"><article class="project" id="training" data-group="technical-training" data-search="RTL &amp; FPGA Design Intensive Training Verilog, APB3, SPI, Zynq, FPGA Training · Jun–Jul 2026 Seven specification-driven missions spanning FSMs, peripheral controllers, bus interfaces and hardware debugging."><div class="card-top"><p class="meta">Training · Jun–Jul 2026</p></div><h3>RTL &amp; FPGA Design Intensive Training</h3><p class="description">Seven specification-driven missions spanning FSMs, peripheral controllers, bus interfaces and hardware debugging.</p><div class="tags"><span>Verilog</span><span>APB3</span><span>SPI</span><span>Zynq</span><span>FPGA</span></div><div class="metric"><strong>7</strong><span>RTL training missions</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
+  <h3>Standalone RTL modules — independently rebuilt</h3><h4>OLED SPI Controller (SH1106)</h4><h4>Architecture & contribution</h4><p>Developed an independent FPGA SPI controller using an Arty Z7-10 and an SH1106 128 × 64 OLED.</p><ul><li>Implemented reset, initialization, clear and text-display control.</li><li>Coordinated command/data selection, serial-clock generation and byte transmission.</li></ul><h4>Validation & results</h4><p>Verified display operation on hardware.</p><h4>Native BRAM Controller</h4><h4>Architecture & contribution</h4><p>Built a BRAM controller with a write, wait, read and check sequence.</p><ul><li>Managed memory control signals and synchronous read latency.</li><li>Used Vivado Integrated Logic Analyzer to inspect state, address and data behavior.</li></ul><h4>Validation & results</h4><p>Verified the standalone controller before beginning AXI integration.</p></div></details></article><article class="project" id="training" data-group="fpga" data-search="RTL &amp; FPGA Design Intensive Training Verilog, APB3, SPI, Zynq, FPGA Training · Jun–Jul 2026 Seven specification-driven missions spanning FSMs, peripheral controllers, bus interfaces and hardware debugging."><div class="card-top"><p class="meta">Training · Jun–Jul 2026</p></div><h3>RTL &amp; FPGA Design Intensive Training</h3><p class="description">Seven specification-driven missions spanning FSMs, peripheral controllers, bus interfaces and hardware debugging.</p><div class="tags"><span>Verilog</span><span>APB3</span><span>SPI</span><span>Zynq</span><span>FPGA</span></div><div class="metric"><strong>7</strong><span>RTL training missions</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
       Jun 2026 – Jul 2026
     </p>
 
@@ -1121,7 +667,461 @@ However, when the erase voltage becomes excessively large (e.g., -15 V), the str
     </a>
   </li>
 </ul>
-  </div></details></article><article class="project" id="lithography" data-group="technical-training" data-search="Photolithography &amp; Process Fundamentals CD, CDU, Overlay, DOF Training · 2026 Studied lithography resolution, alignment and process-control concepts for semiconductor manufacturing."><div class="card-top"><p class="meta">Training · 2026</p></div><h3>Photolithography &amp; Process Fundamentals</h3><p class="description">Studied lithography resolution, alignment and process-control concepts for semiconductor manufacturing.</p><div class="tags"><span>CD</span><span>CDU</span><span>Overlay</span><span>DOF</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><h3>Architecture & contribution</h3><p>Completed introductory semiconductor photolithography training.</p><ul><li>Studied critical dimension (CD), critical dimension uniformity (CDU) and overlay.</li><li>Examined the relationship between numerical aperture, resolution and depth of focus.</li><li>Reviewed lithography considerations for stacked memory structures.</li></ul><h3>Scope & limitations</h3><p>Training experience; no claim of independently operating a production lithography tool.</p></div></details></article></div></section><p class="empty" id="empty" hidden role="status">No projects match your search.</p></main>
+  </div></details></article></div></section><section id="devices" class="category"><div class="category-head"><div><h2>Semiconductor Devices &amp; Technology</h2><p>Device physics, modeling and characterization</p></div><span class="count">2 projects</span></div><div class="cards"><article class="project" id="tcad" data-group="devices" data-search="MOSFET &amp; SONOS Memory Simulation Sentaurus TCAD, Device Physics Training · 2026 Modeled MOSFET transport, scaling effects, leakage and charge-trapping memory behavior."><div class="card-top"><p class="meta">Training · 2026</p></div><h3>MOSFET &amp; SONOS Memory Simulation</h3><p class="description">Modeled MOSFET transport, scaling effects, leakage and charge-trapping memory behavior.</p><div class="tags"><span>Sentaurus TCAD</span><span>Device Physics</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
+    May 2026 
+ </p> 
+
+    <h3>1. Introduction</h3>
+    <p>
+      This project focuses on understanding Synopsys Sentaurus TCAD simulation. The main objective was to simulate semiconductor devices in a virtual environment and visualize their electrical and physical behavior by adjusting device parameters and command code. Through numerical simulation, MOSFET operation, short-channel effects (SCE), device optimization techniques, and SONOS memory operation were investigated. This project connected theoretical semiconductor concepts with practical device simulation and visualization.
+    </p>
+
+    <h3>2. TCAD Workflow</h3>
+    <a href="assets/tcad_workflow.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/tcad_workflow.png" alt="Sentaurus Workbench TCAD workflow" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <p>
+      Sentaurus Workbench was used to organize the simulation flow. Device structures were created in Sentaurus Structure Editor (SDE), electrical characteristics were simulated in Sentaurus Device (SDevice), and physical quantities were visualized in Sentaurus Visual.
+    </p>
+
+    <h3>3. Device Construction</h3>
+
+    <h4>Doping Structure</h4>
+    <a href="assets/doping_structure.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/doping_structure.png" alt="nMOS doping structure" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <p>
+      The nMOS device structure was generated using Sentaurus Structure Editor (SDE). The source and drain regions were heavily doped, while the substrate remained lightly doped to form p-n junctions.
+    </p>
+
+    <h4>Mesh Structure</h4>
+    <a href="assets/mesh_structure.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/mesh_structure.png" alt="TCAD mesh structure" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <p>
+      Mesh refinement was applied near the gate oxide and source/drain junctions, where strong electric-field gradients occur. Fine meshing improves numerical accuracy in regions with rapid physical variation.
+    </p>
+
+    <h3>4. MOSFET Fundamentals</h3>
+
+    <h4>Output Characteristics</h4>
+    <a href="assets/id_vd_output_curve.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/id_vd_output_curve.png" alt="MOSFET Id-Vd output characteristics" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <p>
+      The drain current increases linearly at low drain voltage and gradually enters saturation as the channel approaches pinch-off. Higher gate voltage produces stronger inversion and increases the drain current.
+    </p>
+
+    <h4>Transfer Characteristics</h4>
+    <a href="assets/id_vg_transfer_curve.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/id_vg_transfer_curve.png" alt="MOSFET Id-Vg transfer characteristics" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <p>
+      The transfer curve shows the transition from cutoff to strong inversion. Current below the threshold voltage follows exponential behavior, known as subthreshold conduction.
+    </p>
+    
+    <h4>Long-Channel vs. Short-Channel MOSFET</h4>
+
+    <p>
+      Compared with the long-channel device, the short-channel MOSFET shows larger off-state leakage and degraded gate control. This behavior is caused by stronger drain-channel coupling.
+    </p>
+
+    
+    <h3>5. Short-Channel Effects</h3>
+
+    <h4>Threshold Voltage Roll-Off</h4>
+    <a href="assets/vth_rolloff.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/vth_rolloff.png" alt="Threshold voltage roll-off for different channel lengths" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <p>
+      As channel length decreases, threshold voltage decreases due to charge sharing between the source and drain depletion regions. This effect is known as threshold voltage roll-off.
+    </p>
+
+    <h4>Subthreshold Swing Degradation</h4>
+    <p>
+      The 50 nm device exhibits a more gradual subthreshold slope and higher leakage current. This degradation results from increased short-channel effects and weaker gate control over the channel.
+    </p>
+
+
+    <h4>DIBL</h4>
+    <p>
+      Increasing drain bias lowers the source-channel potential barrier and effectively reduces threshold voltage. This phenomenon is known as Drain-Induced Barrier Lowering (DIBL).
+    </p>
+
+    <h4>Punch-Through</h4>
+    <p>
+      When the source and drain depletion regions merge, carriers can flow directly between the source and drain without sufficient gate control. This leakage mechanism is known as punch-through current.
+    </p>
+
+    <h3>6. Short-Channel Improvement</h3>
+
+    <h4>LDD Structure</h4>
+    <a href="assets/ldd_structure.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/ldd_structure.png" alt="LDD MOSFET structure" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <a href="assets/ldd_vs_short_channel.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/ldd_vs_short_channel.png" alt="LDD and conventional short-channel MOSFET comparison" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <p>
+      A lightly doped drain (LDD) extension was introduced between the channel and the heavily doped drain region. The LDD device exhibits lower leakage current and improved subthreshold behavior because the drain electric field is distributed over a larger distance, reducing DIBL and hot-carrier effects.
+    </p>
+
+    <h4>Halo+LDD vs. LDD Implantation</h4>
+    <a href="assets/halo_structure.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/halo_structure.png" alt="Halo implantation structure" class="project-img" loading="lazy" decoding="async">
+    </a>
+   <p>
+Halo implantation introduces a locally higher body doping concentration near the source and drain junctions. Compared with the LDD-only structure, the Halo+LDD device exhibits a steeper conduction-band profile near the channel edges, indicating stronger electrostatic confinement and improved gate control.
+</p>
+
+<p>
+The additional halo doping suppresses depletion-region encroachment from the source and drain, allowing the channel potential barrier to maintain a more abrupt and well-defined shape. As a result, DIBL, punch-through current, and short-channel effects are reduced while subthreshold behavior is improved.
+</p>
+
+<h4>LDD + HALO vs. Short-Channel : Transfer Characteristic Comparison</h4>
+
+<a href="assets/halo_transfer_comparison.png" target="_blank" rel="noopener noreferrer">
+  <img src="assets/halo_transfer_comparison.png" alt="Transfer characteristic comparison between short-channel and Halo+LDD MOSFET" class="project-img" loading="lazy" decoding="async">
+</a>
+
+<p>
+The transfer characteristics of the conventional short-channel MOSFET and the Halo+LDD device were compared under different drain biases. The conventional short-channel device exhibits larger threshold voltage variation and increased off-state leakage as drain voltage increases.
+</p>
+
+<p>
+In contrast, the Halo+LDD structure maintains a steeper subthreshold slope and reduced drain-bias dependence. The improved electrostatic control suppresses DIBL and short-channel effects, resulting in lower leakage current and more stable threshold voltage behavior.
+</p>
+
+    <h3>7. Gate-Induced Drain Leakage (GIDL)</h3>
+
+<h4>GIDL Current Characteristics</h4>
+
+<a href="assets/gidl_current.png" target="_blank" rel="noopener noreferrer">
+  <img src="assets/gidl_current.png" alt="Drain, source, and substrate current during GIDL operation" class="project-img" loading="lazy" decoding="async">
+</a>
+
+<p>
+  Gate-Induced Drain Leakage (GIDL) was investigated by monitoring the drain, source, and substrate current components during a gate-voltage sweep. Under large negative gate bias, a strong electric field develops near the gate-drain overlap region, inducing band-to-band tunneling and generating leakage current even when the channel remains off.
+</p>
+
+<p>
+  The drain and source currents represent the resulting leakage path, while the substrate current indicates carrier generation inside the silicon body. The appearance of measurable current under negative gate bias confirms the onset of GIDL leakage caused by high-field tunneling rather than normal channel conduction.
+</p>
+
+    <h3>8. SONOS Memory</h3>
+
+    <h4>SONOS Structure and Conduction Band Diagram</h4>
+    <a href="assets/sonos_band_diagram.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/sonos_band_diagram.png" alt="SONOS conduction band diagram" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <p>
+      SONOS memory consists of an oxide-nitride-oxide stack, where charge is stored inside the silicon nitride layer. Unlike a floating-gate memory device, SONOS stores charge in localized trap states within the nitride layer.
+    </p>
+    <p>
+      The conduction-band profile illustrates the tunneling barrier between silicon and the nitride storage layer. Under programming bias, electrons tunnel through the thin oxide layer and become trapped inside the nitride layer.
+    </p>
+
+    <h4>Programming Operation</h4>
+    <a href="assets/sonos_program_trapped_charge.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/sonos_program_trapped_charge.png" alt="SONOS trapped charge under programming voltage" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <a href="assets/sonos_program_transfer_curve.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/sonos_program_transfer_curve.png" alt="SONOS threshold voltage shift during programming" class="project-img" loading="lazy" decoding="async">
+    </a>
+    <p>
+      Increasing gate voltage increases electron trapping inside the nitride layer. Higher trapped charge produces a larger threshold voltage shift. The transfer curves shift toward higher threshold voltage as more charge is trapped, representing the programmed memory state.
+    </p>
+
+    <h4>Erase Operation</h4>
+    <a href="assets/sonos_erase_curve.png" target="_blank" rel="noopener noreferrer">
+      <img src="assets/sonos_erase_curve.png" alt="SONOS erase operation transfer curve" class="project-img" loading="lazy" decoding="async">
+    </a>
+  <p>
+As the erase voltage becomes more negative, more trapped electrons are removed from the nitride layer, resulting in a lower threshold voltage and a stronger erase effect.
+</p>
+
+<p>
+However, when the erase voltage becomes excessively large (e.g., -15 V), the strong electric field may induce unwanted charge injection or charge redistribution within the ONO stack, causing the threshold voltage to increase again.
+</p>
+    <h3>9. CMOS Integration Theory</h3>
+    <p>
+      CMOS fabrication consists of FEOL processes for transistor formation and BEOL processes for interconnect fabrication. FEOL includes oxidation, photolithography, implantation, shallow trench isolation (STI), and well formation. BEOL includes metallization, chemical mechanical polishing (CMP), and interconnect formation.
+    </p>
+
+    <h3>Reflection</h3>
+    <p>
+      Through TCAD simulation, semiconductor concepts that were previously studied only theoretically became visually observable. In particular, short-channel effects, subthreshold conduction, DIBL, GIDL, and SONOS memory operation were better understood by examining electrical characteristics and physical distributions directly from simulation results.
+    </p>
+
+<h3>Project Materials</h3>
+
+<ul>
+  <li>
+    <a href="assets/TCAD_COMMANDCODE_ANNOTATED_FULL.pdf" target="_blank" class="project-link" rel="noopener noreferrer">
+       Annotated Sentaurus TCAD Command Code (PDF)
+    </a>
+  </li>
+
+  <li>
+    <a href="assets/tcad_certificate.pdf" target="_blank" class="project-link" rel="noopener noreferrer">
+       Training Certificate (PDF)
+    </a>
+  </li>
+</ul>
+
+<p>
+  Certificate of Completion issued by the Korea Semiconductor Training Institute (KSTI). 
+  Completed the <em>TCAD Simulation for Nanoelectronic Device Design (Intermediate Level)</em> training program (24 hours).
+</p>
+  </div></details></article><article class="project" id="mosfet" data-group="devices" data-search="MOSFET I–V Characterization 2N7000, Measurement, Device Physics Academic project · 2026 Measured and analyzed MOSFET current–voltage characteristics, inversion and threshold behavior."><div class="card-top"><p class="meta">Academic project · 2026</p></div><h3>MOSFET I–V Characterization</h3><p class="description">Measured and analyzed MOSFET current–voltage characteristics, inversion and threshold behavior.</p><div class="tags"><span>2N7000</span><span>Measurement</span><span>Device Physics</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
+      Spring 2026
+    </p>
+
+    <h3>Project Overview</h3>
+    <p>
+      This project focuses on understanding the fundamental physics behind MOSFET operation and
+      experimentally examining its current–voltage (I–V) characteristics. To prepare for the
+      experiment, I studied the theoretical foundations of semiconductor devices, including
+      carrier behavior, energy-band concepts, p–n junction physics, and MOS capacitor behavior
+      under different bias conditions.
+    </p>
+
+    <p>
+      Based on this theoretical background, I built a breadboard setup using an n-channel MOSFET
+      to measure and analyze its I–V characteristics under different gate and drain bias
+      conditions. The project emphasizes connecting device physics theory to practical
+      measurement and data analysis.
+    </p>
+
+    <h3>My Experience / Project Concept</h3>
+    <p>
+      To prepare for this project, I focused on building a strong theoretical foundation in
+      semiconductor physics. I studied concepts such as crystal lattice structure, energy–momentum
+      (E–k) diagrams, density of states (DOS), Fermi level, and carrier behavior under thermal
+      equilibrium and non-equilibrium conditions.
+    </p>
+
+    <p>
+      I also studied MOS capacitor physics and band diagram behavior under bias, with particular
+      attention to depletion and inversion conditions. In addition, I explored threshold voltage
+      formation, realistic threshold voltage behavior in practical devices, and current–voltage
+      relationships in the linear and saturation regions of MOSFET operation.
+    </p>
+
+    <p>
+      Through this process, I connected theoretical device physics concepts to real experimental
+      measurements by constructing a hardware setup, collecting I–V data, estimating threshold
+      voltage, and analyzing device behavior using plotted measurement results.
+    </p>
+
+    <p>
+  One limitation of this project was that the analysis was primarily based on electrical measurements, and I was not able to directly investigate fabrication-related parameters such as mobility, oxide thickness, or channel geometry.
+</p>
+
+    <p>
+  The derivation of I-V equations:
+</p>
+
+<div class="equation-box">
+  <img src="assets/mosfet_equations_box.jpg" alt="PN junction and MOSFET current equations" loading="lazy" decoding="async">
+</div>
+    
+    <h3>Key Topics and Concepts Applied</h3>
+    <ul>
+      <li>MOS Capacitor Operation and Band Diagram Under Bias</li>
+      <li>Inversion Layer Formation and Threshold Voltage</li>
+      <li>Realistic Threshold Voltage Estimation from Measured Data</li>
+      <li>MOSFET I–V Characteristics (Linear and Saturation Regions)</li>
+      <li>Gate Leakage Characteristics (Ig–Vg and Ig–Vd Behavior)</li>
+      <li>Breadboard Circuit Implementation and Device Measurement</li>
+      <li>Experimental Data Collection and Curve Analysis</li>
+    </ul>
+
+    <h3>Skills</h3>
+    <ul>
+      <li>Semiconductor Device Physics</li>
+      <li>MOSFET Operation Principles</li>
+      <li>MOS Capacitor and Band Diagram Analysis</li>
+      <li>Carrier Transport (Drift and Diffusion)</li>
+      <li>Threshold Voltage Extraction from Experimental Data</li>
+      <li>Breadboard Circuit Implementation</li>
+      <li>Electrical Measurement and Data Analysis</li>
+    </ul>
+
+    <h3>Project Report</h3>
+
+     <div class="project-image-grid">
+     <figure class="project-figure">
+        <img src="assets/mos_band_diagram_inversion.jpg" alt="MOS band diagram under bias showing inversion" class="project-image" loading="lazy" decoding="async">
+        <figcaption>MOS capacitor band diagram under bias illustrating depletion and inversion conditions.</figcaption>
+      </figure>
+
+   
+      <figure class="project-figure">
+        <img src="assets/pn_mosfet_equations.jpg" alt="PN junction and MOSFET IV equations notes" class="project-image" loading="lazy" decoding="async">
+        <figcaption>Representative notes summarizing PN junction and MOSFET I–V equations.</figcaption>
+      </figure>
+
+      <figure class="project-figure">
+        <img src="assets/hardware_implementation.jpg" alt="Breadboard MOSFET hardware implementation" class="project-image" loading="lazy" decoding="async">
+        <figcaption>Hardware implementation of the MOSFET measurement setup on a breadboard and reference figures.</figcaption>
+      </figure>
+      
+      <figure class="project-figure">
+        <img src="assets/iv_data_summary.jpg" alt="Experimental data summary and threshold voltage estimation" class="project-image" loading="lazy" decoding="async">
+        <figcaption>Measured I–V characteristics and experimental threshold voltage estimation.</figcaption>
+      </figure>
+
+
+    </div>
+
+    <h3>Project Materials</h3>
+    <ul>
+      <li>
+        <a href="https://coursera.org/share/77ee5d2268c9be5c9613ec69946ef731" target="_blank" rel="noopener noreferrer">
+          Device Physics Lecture Certificate
+        </a>
+      </li>
+
+      <li>
+        <a href="https://share.goodnotes.com/s/6j0AVk76d1sGcHbeNP9gWW" target="_blank" rel="noopener noreferrer">
+          Notes (GoodNotes)
+        </a>
+      </li>
+
+      
+    </ul>
+  </div></details></article></div></section><section id="circuits" class="category"><div class="category-head"><div><h2>Analog Circuits &amp; Measurement</h2><p>Circuit analysis and hardware validation</p></div><span class="count">2 projects</span></div><div class="cards"><article class="project" id="solar" data-group="circuits" data-search="Solar Panel Monitoring System Op-Amps, ADC, Arduino Academic project · 2025 Built a measurement front end and firmware for voltage, current and power monitoring."><div class="card-top"><p class="meta">Academic project · 2025</p></div><h3>Solar Panel Monitoring System</h3><p class="description">Built a measurement front end and firmware for voltage, current and power monitoring.</p><div class="tags"><span>Op-Amps</span><span>ADC</span><span>Arduino</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
+      Aug 2025 – Dec 2025
+    </p>
+    <h3>Project Overview</h3>
+
+
+    <p>
+      This project involved building a microcontroller-based solar panel monitoring system
+      designed to measure real-time voltage, current, and power from a small-scale solar setup.
+      The system integrated an analog front-end using operational amplifiers, voltage dividers,
+      and a shunt resistor to condition signals for ADC interfacing.
+    </p>
+
+    <p>
+      I designed the measurement circuitry, implemented embedded firmware on an Arduino platform,
+      and validated system behavior using laboratory instruments. The project strengthened my
+      understanding of analog signal conditioning, hardware integration, and practical system-level
+      measurement in an embedded environment.
+    </p>
+
+    <h3>Skills</h3>
+    <ul>
+      <li>Arduino Programming</li>
+      <li>Analog Circuit Design</li>
+      <li>Operational Amplifier (Op-Amp) Circuits</li>
+      <li>Voltage Divider and Shunt Resistor Design</li>
+      <li>ADC Interfacing</li>
+      <li>Oscilloscope Measurement</li>
+      <li>Multimeter Testing</li>
+      <li>Embedded System Integration</li>
+    </ul>
+
+    <h3>Project Images</h3>
+
+    <div class="project-image-grid">
+
+      <figure class="project-figure">
+        <img src="assets/SolarPanel_Hardware.jpg" alt="Solar panel monitoring system hardware prototype" class="project-image" loading="lazy" decoding="async">
+
+        <figcaption>
+          Hardware prototype of the microcontroller-based solar panel monitoring system.
+        </figcaption>
+      </figure>
+
+      <figure class="project-figure">
+        <img src="assets/SolarPanel_Schematic.jpg" alt="Conceptual schematic of analog measurement circuit" class="project-image" loading="lazy" decoding="async">
+
+        <figcaption>
+          Conceptual schematic showing rectifier, voltage divider, and op-amp signal conditioning.
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <h3>Project Materials</h3>
+
+    <ul>
+      <li>
+        <a href="assets/SolarPanel_Report.pdf" download>
+          Analysis Report (PDF)
+        </a>
+      </li>
+    </ul>
+
+  </div></details></article><article class="project" id="bpf" data-group="circuits" data-search="Band-Pass Filter Design Transfer Functions, Bode Plots, Measurement Academic project · 2024 Derived the frequency response of a band-pass filter and compared predictions with experimental measurements."><div class="card-top"><p class="meta">Academic project · 2024</p></div><h3>Band-Pass Filter Design</h3><p class="description">Derived the frequency response of a band-pass filter and compared predictions with experimental measurements.</p><div class="tags"><span>Transfer Functions</span><span>Bode Plots</span><span>Measurement</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><p class="project-date">
+      Nov 2024 - Dec 2024
+    </p>
+
+    <h3>Project Overview</h3>
+
+    <p>
+      This project focused on the design, theoretical analysis, and experimental verification of a
+      band-pass filter (BPF). The goal was to understand how the circuit passes signals within a
+      specific frequency range while attenuating signals outside that range, and to compare theoretical
+      predictions with measured experimental behavior.
+    </p>
+
+    <p>
+      I derived the transfer function in the Laplace domain, analyzed cutoff frequencies, center
+      frequency, and bandwidth, and used Bode plot concepts to interpret the circuit response in the
+      frequency domain. Experimental measurements were then collected and compared with theoretical
+      calculations. The results showed that the measured bandwidth matched the theoretical value
+      closely, while the center frequency showed a larger deviation that was ultimately explained by
+      component tolerances in the resistors and capacitors.
+    </p>
+
+    <h3>My Experience / Project Concept</h3>
+    <p>
+      This project helped me strengthen my understanding of frequency-domain circuit analysis and the
+      relationship between mathematical modeling and real experimental behavior. I learned how to move
+      from circuit configuration to transfer-function derivation, estimate filter characteristics using
+      theoretical expressions, and interpret discrepancies between theory and measurement. In particular,
+      I gained practical insight into how component tolerances influence the center frequency and overall
+      filter response in real hardware.
+    </p>
+
+    <h3>Skills</h3>
+    <ul>
+      <li>Band-Pass Filter Analysis</li>
+      <li>Laplace-Domain Circuit Analysis</li>
+      <li>Transfer Function Derivation</li>
+      <li>Bode Plot Interpretation</li>
+      <li>Frequency Response Measurement</li>
+      <li>Cutoff Frequency / Bandwidth Analysis</li>
+      <li>Oscilloscope / PropScope Measurement</li>
+      <li>Experimental Data Analysis</li>
+    </ul>
+
+    <h3>Project Images</h3>
+    <div class="project-image-grid">
+
+
+      <figure class="project-figure">
+        <img src="assets/BPF_Theoretical_Calculation.jpg" alt="Theoretical frequency-domain calculation and Bode plot for band-pass filter" class="project-image" loading="lazy" decoding="async">
+        <figcaption>
+          Hand-derived frequency-domain analysis, transfer function derivation, and Bode plot interpretation.
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <h3>Project Materials</h3>
+    <ul>
+      <li>
+        <a href="assets/BPF_Report.pdf" download>
+          Analysis Report (PDF)
+        </a>
+      </li>
+    </ul>
+
+  </div></details></article></div></section><section id="technical-training" class="category"><div class="category-head"><div><h2>Technical Training</h2><p>Semiconductor process training</p></div><span class="count">1 project</span></div><div class="cards"><article class="project" id="lithography" data-group="technical-training" data-search="Photolithography &amp; Process Fundamentals CD, CDU, Overlay, DOF Training · 2026 Studied lithography resolution, alignment and process-control concepts for semiconductor manufacturing."><div class="card-top"><p class="meta">Training · 2026</p></div><h3>Photolithography &amp; Process Fundamentals</h3><p class="description">Studied lithography resolution, alignment and process-control concepts for semiconductor manufacturing.</p><div class="tags"><span>CD</span><span>CDU</span><span>Overlay</span><span>DOF</span></div><details><summary>Technical details <span class="expand" aria-hidden="true"></span></summary><div class="detail"><h3>Architecture & contribution</h3><p>Completed introductory semiconductor photolithography training.</p><ul><li>Studied critical dimension (CD), critical dimension uniformity (CDU) and overlay.</li><li>Examined the relationship between numerical aperture, resolution and depth of focus.</li><li>Reviewed lithography considerations for stacked memory structures.</li></ul><h3>Scope & limitations</h3><p>Training experience; no claim of independently operating a production lithography tool.</p></div></details></article></div></section><p class="empty" id="empty" hidden role="status">No projects match your search.</p></main>
 <dialog id="imageDialog" aria-label="Project image preview"><form method="dialog"><button aria-label="Close image preview">Close ×</button></form><img id="previewImage" alt=""></dialog>
 <script>
 const filters = [...document.querySelectorAll('[data-filter]')];
